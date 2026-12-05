@@ -292,7 +292,7 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 **Navin B. Ruas**  
 NBR. Company LTD  
-📧 founder@nbr.company  
+📧 contact@navinbruas.com  
 🌐 https://nbr.company
 
 ## ⭐ Support
